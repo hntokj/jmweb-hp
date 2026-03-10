@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ja">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JM_WEB HP</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <!-- CSS/JS リンク -->
+    <link rel="stylesheet" href="css/style.css?v=1.0.3">
+    <script src="js/script.js"></script>
+    <!-- アイコン -->
+    <link rel="icon" href="image/jmweb_logo/web_top.png" type="image/svg+xml">
+    
+</head>
+
+<body>
+    <div class="div_top">
+    <nav class="navbar bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">JM_WEB <span class="title_span">site for game guide </span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Side menu</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+        </ul>
+        <!--<form class="d-flex mt-3" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>-->
+        </div>
+      </div>
+    </div>
+    </nav>
+
+<!------------------------------------------------------------------------>
+    <div class="contents-body">
+    <!-- BootStrap 写真-->
+    <div id="carouselExampleCaptions" class="carousel slide">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="image/jmweb_logo/web_top.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption">
+        <h5>First slide label</h5>
+        <p>Some representative placeholder content for the first slide.</p>
+    </div>
+    </div>
+    <div class="carousel-item">
+      <img src="image/jmweb_logo/web_top.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption">
+        <h5>Second slide label</h5>
+        <p>Some representative placeholder content for the second slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="image/jmweb_logo/web_top.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption">
+        <h5>Third slide label</h5>
+        <p>Some representative placeholder content for the third slide.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</div>
+
+    </div>
+
+    <!----------------------------------------------------------------------------->
+
+    <div class="div_body">
+        <!--新着, ランキング, 動画-->
+        <div class="btn-group equal-width" role="group" aria-label="Basic radio toggle button group">
+            <input type="radio" class="btn-check link-new" name="btnradio" id="btnradio1" autocomplete="off" checked>
+            <label class="btn btn-outline-primary" for="btnradio1">新着ページ</label>
+
+            <input type="radio" class="btn-check link-ranking" name="btnradio" id="btnradio2" autocomplete="off">
+            <label class="btn btn-outline-primary" for="btnradio2">注目度ランキング</label>
+
+            <input type="radio" class="btn-check link-movie" name="btnradio" id="btnradio3" autocomplete="off">
+            <label class="btn btn-outline-primary" for="btnradio3">動画</label>
+        </div>
+
+        <!-- Card (新着ページが書いてある)-->
+        <div class="card-box">
+        <div class="card mb-3" style="max-width: 1024px;">
+            <div class="row g-0">
+            <div class="col-4">
+                <img src="image/jmweb_logo/web_top.png" class="img-fluid rounded-start" alt="...">
+            </div>
+            <div class="col-8">
+                <div class="card-body">
+                <h5 class="card-title">1</h5>
+                <p class="card-text"><a href="https://hntokj.github.io/jmweb-season25url/">シーズン25情報まとめ!!</a></p>
+                <p class="card-text"><small class="text-body-secondary">S25の情報をまとめた３つのページのリンクはこちらから！</small></p>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div class="card mb-3" style="max-width: 1024px;">
+            <div class="row g-0">
+            <div class="col-4">
+                <img src="image/jmweb_logo/web_top.png" class="img-fluid rounded-start" alt="...">
+            </div>
+            <div class="col-8">
+                <div class="card-body">
+                <h5 class="card-title">2</h5>
+                <p class="card-text"><a href="https://hntokj.github.io/jmweb-season25weapon/">シーズン25 武器調整編</a></p>
+                <p class="card-text"><small class="text-body-secondary">S25の『武器調整』に関するパッチノートの情報をまとめました!</small></p>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div class="card mb-3" style="max-width: 1024px;">
+            <div class="row g-0">
+            <div class="col-4">
+                <img src="image/jmweb_logo/web_top.png" class="img-fluid rounded-start" alt="...">
+            </div>
+            <div class="col-8">
+                <div class="card-body">
+                <h5 class="card-title">3</h5>
+                <p class="card-text"><a href="https://hntokj.github.io/jmweb-season25patchnotes01/">シーズン25 レジェンド調整編</a></p>
+                <p class="card-text"><small class="text-body-secondary">S25の『レジェンド調整』に関するパッチノートの情報をまとめました!</small></p>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div class="card mb-3" style="max-width: 1024px;">
+            <div class="row g-0">
+            <div class="col-4">
+                <img src="image/jmweb_logo/web_top.png" class="img-fluid rounded-start" alt="...">
+            </div>
+            <div class="col-8">
+                <div class="card-body">
+                <h5 class="card-title">4</h5>
+                <p class="card-text"><a href="https://hntokj.github.io/jmweb-season25newchar/">S25新キャラ『スパロー』最新情報!!</a></p>
+                <p class="card-text"><small class="text-body-secondary">5月7日から始まるシーズン25「PRODIGY」で神童と呼ばれる若き弓使いスパローが登場!!!</small></p>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div class="card mb-3" style="max-width: 1024px;">
+            <div class="row g-0">
+            <div class="col-4">
+                <img src="image/jmweb_logo/web_top.png" class="img-fluid rounded-start" alt="...">
+            </div>
+            <div class="col-8">
+                <div class="card-body">
+                <h5 class="card-title">5</h5>
+                <p class="card-text"><a href="https://hntokj.github.io/jmweb-season24weapon/">シーズン24 武器調整編</a></p>
+                <p class="card-text"><small class="text-body-secondary">S24の『武器調整』に関するパッチノートの情報をまとめました!</small></p>
+                </div>
+            </div>
+            </div>
+        </div>
+        </div>
+
+
+
+    </div>
+
+<!-- フッター -->
+  <footer>
+    <div class="footer">
+    <div class="footer1">
+        <img src="image/jmweb_logo/JM_WEB_footer.png">
+    </div>
+    <div class="footer2">
+        <a href="#" class="footer_home"><img src="image/logo/laptop.svg"></a>
+        <a href="https://x.com/jmweb_kui91" class="footer_X"><img src="image/logo/x-logo.svg"></a>
+        <a href="https://www.youtube.com/channel/UCayVxh51Jk8Na2wokfh17lQ" class="footer_YouTube"><img src="image/logo/youtube-logo.svg"></a>
+        <a href="mailto:jmweb0819@gmail.com" class="footer_mail"><img src="image/logo/envelope.svg"></a>
+    </div>
+    <div class="footer3">
+        <p>JM_WEB ~site for game guide~ <span style="font-size: smaller;">2024-2025</span></p>
+    </div>
+    </div>
+  </footer>
+
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+</body>
+</html>

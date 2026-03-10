@@ -1,0 +1,205 @@
+body{
+    width: 100%;
+    background-image: url('../image/jmweb_logo/web-bg.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+/* 新着など　リンク*/
+.btn-group.equal-width {
+  display: flex;
+  width: 100%;
+  margin: 30px auto;
+}
+.btn-group.equal-width .btn {
+  flex: 1;              /* 幅を均等に */
+  text-align: center;   /* 文字を中央寄せ */
+}
+
+/*========================================*/
+/*フッター*/
+.footer{
+    width: 100%;
+    background-color: rgb(60, 60, 60);
+    bottom: 0;
+    left: 0;
+}
+.footer1{
+    width: 100%;
+    text-align: center;
+    border-top: 3px solid black;
+}
+.footer1 img{
+    width: 40%;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 1.0rem;
+}
+.footer2{
+    display: flex;
+    width: 50%;
+    margin: 1.0rem auto;
+    border-top: 3px solid black;
+    border-bottom: 3px solid black;
+}
+.footer_home, .footer_X, .footer_YouTube, .footer_mail{
+    width: 4rem;  
+    height: 4rem;
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    background-color: white;
+
+    display: flex;               /* フレックスボックス */
+    justify-content: center;     /* 横方向の中央揃え */
+    align-items: center;         /* 縦方向の中央揃え */
+}
+.footer_home img{
+    width: 50%;
+}
+.footer_X img{
+    width: 50%;
+}
+.footer_YouTube img{
+    width: 50%;
+}
+
+.footer3{
+    width: 100%;
+    bottom: 0;
+}
+.footer3 p{
+    text-align: center;
+    color: white;
+}
+
+
+/* スマホ用 */
+@media screen and (max-width: 768px) {
+/* ---------- TOP ----------*/
+  /*灰色　背景*/
+  .navbar{ 
+    padding: 0px;
+  }
+  /*文字サイズ*/
+  .navbar-brand{
+  font-size: 16px;
+  }
+  .title_span {
+    font-size: 12px;
+  }
+
+  /* ハンバーガー */
+  .navbar-toggler {
+    padding: 4px 8px;   /* 余白を小さく */
+    font-size: 14px;    /* ボタンサイズ縮小 */
+  }
+  .navbar-toggler-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* sidebar 範囲 */
+  .offcanvas{
+    width: 50% !important;
+  }
+  /* 文字 (Sidemenu)*/
+  .offcanvas-title{
+    font-size: 20px;
+  }
+  /* 文字(Homeとか) */
+  .nav-link{
+    font-size: 16px;
+  }
+
+  /* ========== TOP 写真切り替え ==========*/
+  /* 写真　範囲 */
+  .contents-body{
+    width: 90%;
+    margin: 10px auto;
+  }
+  /* 白文字 */
+  .carousel-caption{
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 2px;
+    margin: 0;
+  }
+  .carousel-caption h5{
+    font-size: 12px;
+    padding: 0;
+    margin: 0;
+  }
+  .carousel-caption p{
+    font-size: 8px;
+    padding: 0;
+    margin: 0;
+  }
+  /* 白バー */
+  .carousel-indicators{
+    position: bottom;
+    margin: 0;
+    padding: 0;
+  }
+
+
+/* ---------- BODY ----------*/
+  /* 新着など　リンク*/
+.btn-group.equal-width {
+  display: flex;
+  width: 100%;
+  margin: 10px auto;
+}
+.btn-group.equal-width .btn {
+  font-size: 12px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+}
+
+/* カード */
+.card{
+  width: 90%;
+  margin: 0 auto;
+}
+
+/* カード内　文字 */
+.card-body{
+  padding: 0;
+}
+.card-text {
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+.text-body-secondary{
+  font-size: 8px;
+}
+
+/*カード内 範囲指定*/
+.col-4{ /*写真*/
+  width: 45%;
+}
+.col-8{ /*文字*/
+  width: 55%;
+}
+
+
+/* ---------- FOOTER ----------*/
+.footer1 img{
+  width: 80%;
+}
+.footer_home, .footer_X, .footer_YouTube, .footer_mail{
+  width: 3rem;
+  height: 3rem;
+}
+
+
+
+
+
+
+
+
+
+
+}
